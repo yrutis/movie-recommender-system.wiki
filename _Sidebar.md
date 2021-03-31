@@ -3,6 +3,18 @@
 **Project Overview**
 * [Introduction](Introduction)
 * [Decision](Decision)
-* [Introduction](Introduction)
+* [Technologies](Technologies)
 
-* [Introduction](Introduction)
+**User Guide**
+* [Free User Guide](Free-User-Guide)
+* [Member Guide](Member-Guide)
+
+**Project Architecture**
+* [Web App Frontend](Web-App-Frontend)
+* [Free Service](Free-Service)
+* [Member Service](Member-Service)
+* [Inference Service](Inference-Service)
+* [Training Service](Training-Service)
+
+**Other**
+* [API](API)
