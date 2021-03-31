@@ -2,7 +2,7 @@
 
 **Project Overview**
 * [Introduction](Introduction)
-* [Decision](Decision)
+* [Decisions](Decisions)
 * [Technologies](Technologies)
 
 **User Guide**
