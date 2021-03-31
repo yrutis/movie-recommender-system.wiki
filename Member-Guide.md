@@ -1,0 +1,1 @@
+For members, they can register and log in with their accounts. They can choose movies or actors and wait for 24h to get more personalized recommendations. They can further filter movies according to genres and ratings. After that, they can add more movies or actors and choose to get recommendations again. (Replace it with instructions about how to use the app for members)
