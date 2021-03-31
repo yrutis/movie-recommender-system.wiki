@@ -1,0 +1,1 @@
+For free users, they can choose movies and actors they like from the given options and then instantly get recommendations of movies. They can further filter movies according to genres and ratings. (Replace it with instructions about how to use the app for free users)
