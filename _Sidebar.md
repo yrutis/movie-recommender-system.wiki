@@ -4,7 +4,7 @@
 * [Introduction](Introduction)
 * [Decisions](Decisions)
 * [Technologies](Technologies)
-* [Project Setup](Project Setup)
+* [Project Setup](Project-Setup)
 
 **User Guide**
 * [Free User Guide](Free-User-Guide)
