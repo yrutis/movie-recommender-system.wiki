@@ -19,5 +19,4 @@
 * [Training Service](Training-Service)
 
 **Other**
-* [API](API)
 * [Movie Ranking](Movie-Ranking)
