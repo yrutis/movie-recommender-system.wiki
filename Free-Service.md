@@ -53,7 +53,7 @@ Returns a list of movies
 <p>
 
 ```
-GET http://server:port/api/movies/1/5
+GET http://localhost:8081/api/movies/1/5
 ```
 
 </p>
@@ -61,8 +61,72 @@ GET http://server:port/api/movies/1/5
 <p>
 
 ```json
-{
-}
+[
+    {
+        "id": 49047,
+        "title": "Gravity",
+        "tagline": "Don't Let Go",
+        "overview": "Dr. Ryan Stone, a brilliant medical engineer on her first Shuttle mission, with veteran astronaut Matt Kowalsky in command of his last flight before retiring. But on a seemingly routine spacewalk, disaster strikes. The Shuttle is destroyed, leaving Stone and Kowalsky completely alone-tethered to nothing but each other and spiraling out into the blackness of space. The deafening silence tells them they have lost any link to Earth and any chance for rescue. As fear turns to panic, every gulp of air eats away at what little oxygen is left. But the only way home may be to go further out into the terrifying expanse of space.",
+        "genres": [
+            {
+                "id": 878,
+                "name": "Science Fiction"
+            },
+            {
+                "id": 53,
+                "name": "Thriller"
+            },
+            {
+                "id": 18,
+                "name": "Drama"
+            }
+        ],
+        "popularity": 24.674,
+        "runtime": 91,
+        "revenue": 7.23192705E8,
+        "budget": 1.05E8,
+        "cast": null,
+        "watchProviders": null,
+        "imdbId": "tt1454468",
+        "originalLanguage": "en",
+        "originalTitle": "Gravity",
+        "spokenLanguages": [
+            {
+                "name": "English",
+                "englishName": "English",
+                "languageCode": "en"
+            }
+        ],
+        "posterPath": "/wmUeEacsFZzDndaeOtNNmy26rYJ.jpg",
+        "productionCompanies": [
+            {
+                "name": "Esperanto Filmoj",
+                "originCountry": "US"
+            },
+            {
+                "name": "Warner Bros. Pictures",
+                "originCountry": "US"
+            },
+            {
+                "name": "Heyday Films",
+                "originCountry": "GB"
+            }
+        ],
+        "productionCountries": [
+            {
+                "name": "United Kingdom",
+                "countryCode": "GB"
+            },
+            {
+                "name": "United States of America",
+                "countryCode": "US"
+            }
+        ],
+        "voteAverage": 7.2,
+        "voteCount": 12369,
+        "releaseDate": "2013-10-03"
+    }
+]
 ```
 
 </p>
@@ -77,6 +141,33 @@ Returns a list of actors
 | PATH VARIABLES | amount = the number of actors to be returned, popularity = the popularity of the actors to be returned |
 | RESPONSE | list of actors |
 
+
+<details>
+<summary>Example Request/Response</summary>
+<b>Request</b>
+<p>
+
+```
+GET http://localhost:8081/api/actors/1/5
+```
+
+</p>
+<b>Response</b>
+<p>
+
+```json
+[
+    {
+        "id": 192,
+        "name": "Morgan Freeman",
+        "profilePath": "/oIciQWr8VwKoR8TmAw1owaiZFyb.jpg"
+    }
+]
+```
+
+</p>
+</details>  
+
 ### Get Recommendations
 Returns a list of actors
 |||
@@ -85,6 +176,227 @@ Returns a list of actors
 | METHOD | POST |
 | REQUEST BODY | RatingDto object containing list of actor ratings and list of movie ratings |
 | RESPONSE | list of recommended movies |
+
+<details>
+<summary>Example Request/Response</summary>
+<b>Request</b>
+<p>
+
+```
+GET http://localhost:8081/api/recommendations
+```
+
+</p>
+<b>Request Body</b>
+<p>
+
+```json
+{
+    "actorRatings": [
+        {
+            "tmdbId": 127738,
+            "rating": 3
+        },
+        {
+            "tmdbId": 34,
+            "rating": 3
+        },
+        {
+            "tmdbId": 12834,
+            "rating": 3
+        }
+    ],
+    "movieRatings": [
+        {
+            "tmdbId": 381284,
+            "rating": 4
+        },
+        {
+            "tmdbId": 120,
+            "rating": 2
+        },
+        {
+            "tmdbId": 281957,
+            "rating": 2
+        }
+    ]
+}
+```
+
+</p>
+<b>Response</b>
+<p>
+
+```json
+[
+    {
+        "id": 767,
+        "title": "Harry Potter and the Half-Blood Prince",
+        "tagline": "Dark Secrets Revealed",
+        "overview": "As Lord Voldemort tightens his grip on both the Muggle and wizarding worlds, Hogwarts is no longer a safe haven. Harry suspects perils may even lie within the castle, but Dumbledore is more intent upon preparing him for the final battle fast approaching. Together they work to find the key to unlock Voldemorts defenses and to this end, Dumbledore recruits his old friend and colleague Horace Slughorn, whom he believes holds crucial information. Even as the decisive showdown looms, romance blossoms for Harry, Ron, Hermione and their classmates. Love is in the air, but danger lies ahead and Hogwarts may never be the same again.",
+        "genres": [
+            {
+                "id": 12,
+                "name": "Adventure"
+            },
+            {
+                "id": 14,
+                "name": "Fantasy"
+            }
+        ],
+        "popularity": 86.053,
+        "runtime": 153,
+        "revenue": 9.33959197E8,
+        "budget": 2.5E8,
+        "cast": {
+            "cast": [
+                {
+                    "name": "Daniel Radcliffe",
+                    "character": "Harry Potter",
+                    "order": 0
+                },
+                {
+                    "name": "Rupert Grint",
+                    "character": "Ron Weasley",
+                    "order": 1
+                },
+                {
+                    "name": "Emma Watson",
+                    "character": "Hermione Granger",
+                    "order": 2
+                }
+            ]
+        },
+        "watchProviders": {
+            "link": "https://www.themoviedb.org/movie/767-harry-potter-and-the-half-blood-prince/watch?locale=CH",
+            "rent": [
+                {
+                    "providerName": "Apple iTunes",
+                    "logoPath": "/q6tl6Ib6X5FT80RMlcDbexIo4St.jpg",
+                    "displayPriority": 2
+                },
+                {
+                    "providerName": "SwissCom",
+                    "logoPath": "/dSBzj4T9P7PMUr015gnV7meT2LR.jpg",
+                    "displayPriority": 3
+                },
+                {
+                    "providerName": "Hollystar",
+                    "logoPath": "/567LmXMmafb8e2jGOmpHDZNl2r8.jpg",
+                    "displayPriority": 8
+                },
+                {
+                    "providerName": "Videobuster",
+                    "logoPath": "/kd2fTHmmkCuZ4lCucf8xH48sl89.jpg",
+                    "displayPriority": 22
+                },
+                {
+                    "providerName": "Microsoft Store",
+                    "logoPath": "/paq2o2dIfQnxcERsVoq7Ys8KYz8.jpg",
+                    "displayPriority": 41
+                },
+                {
+                    "providerName": "Google Play Movies",
+                    "logoPath": "/p3Z12gKq2qvJaUOMeKNU2mzKVI9.jpg",
+                    "displayPriority": 52
+                },
+                {
+                    "providerName": "Rakuten TV",
+                    "logoPath": "/wuViyDkbFp4r7VqI0efPW5hFfQj.jpg",
+                    "displayPriority": 91
+                },
+                {
+                    "providerName": "Pantaflix",
+                    "logoPath": "/p9T3rJjhDEK7QE56EhqC6nRgsLY.jpg",
+                    "displayPriority": 543
+                }
+            ],
+            "flatrate": [
+                {
+                    "providerName": "Amazon Prime Video",
+                    "logoPath": "/68MNrwlkpF7WnmNPXLah69CR5cb.jpg",
+                    "displayPriority": 70
+                }
+            ],
+            "buy": [
+                {
+                    "providerName": "Apple iTunes",
+                    "logoPath": "/q6tl6Ib6X5FT80RMlcDbexIo4St.jpg",
+                    "displayPriority": 2
+                },
+                {
+                    "providerName": "SwissCom",
+                    "logoPath": "/dSBzj4T9P7PMUr015gnV7meT2LR.jpg",
+                    "displayPriority": 3
+                },
+                {
+                    "providerName": "Hollystar",
+                    "logoPath": "/567LmXMmafb8e2jGOmpHDZNl2r8.jpg",
+                    "displayPriority": 8
+                },
+                {
+                    "providerName": "Videobuster",
+                    "logoPath": "/kd2fTHmmkCuZ4lCucf8xH48sl89.jpg",
+                    "displayPriority": 22
+                },
+                {
+                    "providerName": "Microsoft Store",
+                    "logoPath": "/paq2o2dIfQnxcERsVoq7Ys8KYz8.jpg",
+                    "displayPriority": 41
+                },
+                {
+                    "providerName": "Google Play Movies",
+                    "logoPath": "/p3Z12gKq2qvJaUOMeKNU2mzKVI9.jpg",
+                    "displayPriority": 52
+                },
+                {
+                    "providerName": "Rakuten TV",
+                    "logoPath": "/wuViyDkbFp4r7VqI0efPW5hFfQj.jpg",
+                    "displayPriority": 91
+                }
+            ]
+        },
+        "imdbId": "tt0417741",
+        "originalLanguage": "en",
+        "originalTitle": "Harry Potter and the Half-Blood Prince",
+        "spokenLanguages": [
+            {
+                "name": "English",
+                "englishName": "English",
+                "languageCode": "en"
+            }
+        ],
+        "posterPath": "/z7uo9zmQdQwU5ZJHFpv2Upl30i1.jpg",
+        "productionCompanies": [
+            {
+                "name": "Warner Bros. Pictures",
+                "originCountry": "US"
+            },
+            {
+                "name": "Heyday Films",
+                "originCountry": "GB"
+            }
+        ],
+        "productionCountries": [
+            {
+                "name": "United Kingdom",
+                "countryCode": "GB"
+            },
+            {
+                "name": "United States of America",
+                "countryCode": "US"
+            }
+        ],
+        "voteAverage": 7.7,
+        "voteCount": 14608,
+        "releaseDate": "2009-07-07"
+    },
+    ...
+]
+```
+
+</p>
+</details>  
 
 ## Using Popularity to return movies and actors
 In the frontend, the users should be able to rate different movies and actors. Since there are many movies/actors in the database, we want to show more popular movies/actors with a higher likelihood. To achieve this, we sort the movies/actors in the database based on their popularity score (provided in the dataset). We then select a ID of a movies/actors based on a negative exponential distribution, described [here](https://stackoverflow.com/a/20408401).
