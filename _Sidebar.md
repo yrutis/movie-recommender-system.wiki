@@ -10,8 +10,8 @@
 * [Free User Guide](Free-User-Guide)
 * [Member Guide](Member-Guide)
 
-**Project Architecture**
-* [General Architecture](General-Architecture)
+**Microservice Documentation**
+* [General Architecture Overview](General-Architecture)
 * [Web App Frontend](Web-App-Frontend)
 * [Free Service](Free-Service)
 * [Member Service](Member-Service)
