@@ -1,6 +1,6 @@
 # Member-Service, Spring Boot Microservice [![Build Status](https://travis-ci.com/yrutis/movie-recommender-system.svg?branch=main)](https://travis-ci.com/yrutis/movie-recommender-system) [![Quality Gate Status](https://sonaruzh.dev.eng.c-alm.ch/api/project_badges/measure?project=mrs-member-service&metric=alert_status)](https://sonaruzh.dev.eng.c-alm.ch/dashboard?id=mrs-member-service)
 
-The purpose of the member-service microservice is to handle all requests related to the functionalities that are available for registered users. Since the quality of the initial dataset was too bad, we only use the IDs and popularity scores of movies and actors. With the IDs we query the original [The Movie Database API](https://developers.themoviedb.org/3) to get up to date information about movies and actors.
+The purpose of the member-service microservice is to handle all requests related to the functionalities that are available for registered users. 
 
 ## Configuration
 In the `application.yml` file of the microservice, a few important properties can be configured.
@@ -487,3 +487,9 @@ GET http://localhost:8080/api/recommendations/train
 No response
 </p>
 </details>  
+
+## The Movie Database API
+Since the quality of the initial dataset was too bad, we only use the IDs and popularity scores of movies and actors. With the IDs we query the original [The Movie Database API](https://developers.themoviedb.org/3) to get up to date information about movies and actors. Requests to the Movie Database API are cached using the default spring caching mechanism.
+
+## Security
+In order to protect the member endpoints, we use Basic Authentication. Another option would have been OAuth2, but in our use case, we do not need sessions or enhanced user access with different roles etc. Therefore, we implemented simple Basic Authentication and use BCrypt for password encryption.
