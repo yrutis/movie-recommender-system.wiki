@@ -7,9 +7,9 @@
 * [Project Setup](Project-Setup)
 
 **User Guide**
+* [Quick Start](Quick-Start)
 * [Free User Guide](Free-User-Guide)
 * [Member Guide](Member-Guide)
-* [Quick Start](Quick-Start)
 
 **Project Architecture**
 * [General Architecture](General-Architecture)
