@@ -43,8 +43,30 @@ Returns a list of movies
 | ------------- | ------------- |
 | URL | http://server:port/api/movies/{amount}/{popularity} |
 | METHOD | GET |
+| CONTENT-TYPE| application/json |
 | PATH VARIABLES | amount = the number of movies to be returned, popularity = the popularity of the movies to be returned |
 | RESPONSE | list of movies |
+
+<details>
+<summary>Example Request/Response</summary>
+<b>Request</b>
+<p>
+
+```
+GET http://server:port/api/movies/1/5
+```
+
+</p>
+<b>Response</b>
+<p>
+
+```json
+{
+}
+```
+
+</p>
+</details>  
 
 ### Get Actors
 Returns a list of actors
