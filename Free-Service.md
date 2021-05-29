@@ -1,6 +1,6 @@
 # Free-Service, Spring Boot Microservice [![Build Status](https://travis-ci.com/yrutis/movie-recommender-system.svg?branch=main)](https://travis-ci.com/yrutis/movie-recommender-system) [![Quality Gate Status](https://sonaruzh.dev.eng.c-alm.ch/api/project_badges/measure?project=mrs-free-service&metric=alert_status)](https://sonaruzh.dev.eng.c-alm.ch/dashboard?id=mrs-free-service)
 
-The purpose of the free-service microservice is to handle all requests related to the functionalities that are available without being logged in. Since the quality of the initial dataset was too bad, we only use the IDs and popularity scores of movies and actors. With the IDs we query the original [The Movie Database API](https://developers.themoviedb.org/3) to get up to date information about movies and actors.
+The purpose of the free-service microservice is to handle all requests related to the functionalities that are available without being logged in. Since the quality of the initial dataset was too bad, we only use the IDs and popularity scores of movies and actors. With the IDs we query the original [The Movie Database API](https://developers.themoviedb.org/3) to get up to date information about movies and actors. Requests to the Movie Database API are cached.
 
 ## Configuration
 In the `application.yml` file of the microservice, a few important properties can be configured.
