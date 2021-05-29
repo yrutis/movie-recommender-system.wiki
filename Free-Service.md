@@ -39,26 +39,30 @@ After building the project using `mvn clean install`, a `free-service.jar` file 
 ### Get Movies
 Returns a list of movies
 
-URL | http://server:port/api/movies/{amount}/{popularity}
-METHOD | GET
-PATH VARIABLES | amount = the number of movies to be returned, popularity = the popularity of the movies to be returned
-RESPONSE | list of movies
+|||
+| ------------- | ------------- |
+| URL | http://server:port/api/movies/{amount}/{popularity} |
+| METHOD | GET |
+| PATH VARIABLES | amount = the number of movies to be returned, popularity = the popularity of the movies to be returned |
+| RESPONSE | list of movies |
 
 ### Get Actors
 Returns a list of actors
-
-URL | http://server:port/api/actors/{amount}/{popularity}
-METHOD | GET
-PATH VARIABLES | amount = the number of actors to be returned, popularity = the popularity of the actors to be returned
-RESPONSE | list of actors
+|||
+| ------------- | ------------- |
+| URL | http://server:port/api/actors/{amount}/{popularity} |
+| METHOD | GET |
+| PATH VARIABLES | amount = the number of actors to be returned, popularity = the popularity of the actors to be returned |
+| RESPONSE | list of actors |
 
 ### Get Recommendations
 Returns a list of actors
-
-URL | http://server:port/api/recommendations
-METHOD | POST
-REQUEST BODY | RatingDto object containing list of actor ratings and list of movie ratings
-RESPONSE | list of recommended movies
+|||
+| ------------- | ------------- |
+| URL | http://server:port/api/recommendations |
+| METHOD | POST |
+| REQUEST BODY | RatingDto object containing list of actor ratings and list of movie ratings |
+| RESPONSE | list of recommended movies |
 
 ## Using Popularity to return movies and actors
 In the frontend, the users should be able to rate different movies and actors. Since there are many movies/actors in the database, we want to show more popular movies/actors with a higher likelihood. To achieve this, we sort the movies/actors in the database based on their popularity score (provided in the dataset). We then select a ID of a movies/actors based on a negative exponential distribution, described [here](https://stackoverflow.com/a/20408401).
@@ -76,3 +80,5 @@ Furthermore, we generated 1000 random IDs using a slider-value of 10, which is s
 ![Histogram](https://i.ibb.co/L9Bd84C/h2.png)
 
 On a first glance, the histograms look quite similar. But the ID buckets differ by a lot. Whereas with a slider value of 1 the buckets range until 10000, with a slider-value of 10 they only range to 780. So roughly the top 10% of movies have a chance to be selected.
+
+
