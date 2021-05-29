@@ -1,0 +1,1 @@
+![Architecture](https://i.ibb.co/zQHSt56/Capture.png)
