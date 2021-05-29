@@ -11,6 +11,7 @@
 * [Member Guide](Member-Guide)
 
 **Project Architecture**
+* [General Architecture](General-Architecture)
 * [Web App Frontend](Web-App-Frontend)
 * [Free Service](Free-Service)
 * [Member Service](Member-Service)
