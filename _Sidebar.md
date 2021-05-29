@@ -2,7 +2,6 @@
 
 **Project Overview**
 * [Introduction](Introduction)
-* [Decisions](Decisions)
 * [Technologies](Technologies)
 * [Project Setup](Project-Setup)
 
