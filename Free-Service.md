@@ -1,6 +1,6 @@
 # Free-Service, Spring Boot Microservice [![Build Status](https://travis-ci.com/yrutis/movie-recommender-system.svg?branch=main)](https://travis-ci.com/yrutis/movie-recommender-system) [![Quality Gate Status](https://sonaruzh.dev.eng.c-alm.ch/api/project_badges/measure?project=mrs-free-service&metric=alert_status)](https://sonaruzh.dev.eng.c-alm.ch/dashboard?id=mrs-free-service)
 
-The purpose of the free-service microservice is to handle all requests related to the functionalities that are available without being logged in. Since the quality of the initial dataset was too bad, we only use the IDs and popularities. With the IDs we query the original [The Movie Database API](https://developers.themoviedb.org/3) to get up to date information about movies and actors.
+The purpose of the free-service microservice is to handle all requests related to the functionalities that are available without being logged in. Since the quality of the initial dataset was too bad, we only use the IDs and popularity scores of movies and actors. With the IDs we query the original [The Movie Database API](https://developers.themoviedb.org/3) to get up to date information about movies and actors.
 
 ## Configuration
 In the `application.yml` file of the microservice, a few important properties can be configured.
@@ -26,7 +26,7 @@ In the `application.yml` file of the microservice, a few important properties ca
 ```
 
 ## Run the microservice
-In order to run the free-service, the postgres database has to be running first! Make sure you provide a valid tmdb API-KEY.
+In order to run the free-service, the postgres database has to be running first! Make sure you provide a valid tmdb API-KEY. On the first startup, the free-service initializes the database with the modified movie and actor data provided by the initial dataset. 
 ### Docker-Compose
 The easiest way to run the free-service is using the `docker-compose.yml` file provided in the project root.
 ### Using an IDE
@@ -138,6 +138,7 @@ Returns a list of actors
 | ------------- | ------------- |
 | URL | http://server:port/api/actors/{amount}/{popularity} |
 | METHOD | GET |
+| CONTENT-TYPE| application/json |
 | PATH VARIABLES | amount = the number of actors to be returned, popularity = the popularity of the actors to be returned |
 | RESPONSE | list of actors |
 
@@ -174,6 +175,7 @@ Returns a list of actors
 | ------------- | ------------- |
 | URL | http://server:port/api/recommendations |
 | METHOD | POST |
+| CONTENT-TYPE| application/json |
 | REQUEST BODY | RatingDto object containing list of actor ratings and list of movie ratings |
 | RESPONSE | list of recommended movies |
 
