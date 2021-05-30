@@ -1,1 +1,21 @@
-For members, they can register and log in with their accounts. They can choose movies or actors and wait for 24h to get more personalized recommendations. They can further filter movies according to genres and ratings. After that, they can add more movies or actors and choose to get recommendations again. (Replace it with instructions about how to use the app for members)
+In this section, we show how a member can signup, login, rate some movies, and retrieve recommendations. 
+First, start the webapp (e.g. using docker-compose) and navigate to localhost. After clicking custom recommendations on the homepage press "create account" illustrated below.
+
+https://i.ibb.co/DW8w8sk/member-1.png
+
+Then create a user as shown in the following image.
+
+https://i.ibb.co/PT6WSgs/member-2.png
+
+After creating the account, log in.
+
+https://i.ibb.co/gZFrWnT/member-3.png
+
+When the user is logged in, he/she can rate some movies.
+https://i.ibb.co/TMyNQBt/member-movie-ratings.png
+
+The user can also rate actors.
+https://i.ibb.co/BBgXyHG/member-rate-actors.png
+
+After the user has rated movies and/or actors, he/she will receive personalized recommendations on the recommendations page. The training is started every 24 hours. For illustration purposes, the training can be started by pressing on the link "For demonstration purposes, you can click here..."
+https://i.ibb.co/PQzc2ZF/member-results.png
