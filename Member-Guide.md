@@ -21,4 +21,4 @@ The user can also rate actors.
 
 After the user has rated movies and/or actors, he/she will receive personalized recommendations on the recommendations page. The training is started every 24 hours. For illustration purposes, the training can be started by pressing on the link "For demonstration purposes, you can click here..."
 
-![](https://i.ibb.co/PQzc2ZF/member-results.png)
+![](https://i.ibb.co/BL1fWNv/memberrec.png)
