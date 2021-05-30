@@ -42,7 +42,7 @@ Start the server:
 Returns true (training session started), status code 202
 |||
 | ------------- | ------------- |
-| URL | http://server:port/recommendations |
+| URL | http://server:port/train-recommendations |
 | METHOD | GET |
 | CONTENT-TYPE| application/json |
 | RESPONSE | true, status code 202 |
