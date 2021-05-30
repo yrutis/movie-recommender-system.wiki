@@ -24,7 +24,7 @@ First, navigate to the inference-service folder. Then, create a new virtual envi
 ## Endpoint
 
 ### Get Recommendations
-Returns a list of actors
+Returns a list of movie IDs
 |||
 | ------------- | ------------- |
 | URL | http://server:port/recommendations |
