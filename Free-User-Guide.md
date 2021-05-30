@@ -12,7 +12,11 @@ Then rate the actors or reload actors you don't know. Optionally you can change 
 ![Free recommendations3](https://i.ibb.co/ySmdVtY/free-3-PNG.png)
 
 
-Finally, you retrieve your recommendations. You can filter the recommended movies by genre, release, language, and much more.
+Finally, you retrieve your recommendations.
 
 ![Free recommendations4](https://i.ibb.co/Fsfgc4Y/free-4.png)
+
+You can filter the recommended movies by genre, release, language, and much more.
+
+![Free recommendations4]*https://i.ibb.co/bdMt8ws/memberfilters.png)
 
