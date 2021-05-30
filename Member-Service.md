@@ -433,7 +433,7 @@ GET http://localhost:8080/api/recommendations
 </details> 
  
 ### Last Training
-Get the date and time of the last training for the currently signed-in user.
+Get the date and time of the last training for the currently signed-in user. Basic Authentication Required.
 |||
 | ------------- | ------------- |
 | URL | http://server:port/api/recommendations/lastTrained |
