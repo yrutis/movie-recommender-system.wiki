@@ -8,7 +8,7 @@ We used the Gitflow branching model, shown in the image below.
 
 ![Giflow Model](https://i.ibb.co/s28rqwK/4-2-1-1-gitflow.png)
 
-Sometimes it was not clear where the code belongs (e.g. tests). Then we created a branch without the prefix "hotfix" or "feature".
+Sometimes it was not clear where the code belongs (e.g. integration tests). Then we created a branch without the prefix "hotfix" or "feature".
 
 ## Pull Requests
 Regularly, we merged the branches into the development branch (e.g. after a feature has been completed). 
