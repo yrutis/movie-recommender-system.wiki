@@ -1,5 +1,3 @@
-inference-service implementation details
-
 # Inference-Service, Flask Microservice [![Build Status](https://travis-ci.com/yrutis/movie-recommender-system.svg?branch=main)](https://travis-ci.com/yrutis/movie-recommender-system) [![Quality Gate Status](https://sonaruzh.dev.eng.c-alm.ch/api/project_badges/measure?project=mrs-inference-service&metric=alert_status)](https://sonaruzh.dev.eng.c-alm.ch/dashboard?id=mrs-inference-service)
 
 The purpose of the inference-service microservice is to generate movie recommendations for free users (not signed-in users). 
