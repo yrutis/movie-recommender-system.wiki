@@ -9,7 +9,7 @@ We will refer to free users as clients in this section to avoid confusion.
 When the inference-service receives the ratings from the client, we first search for all the movies that have been rated by other users in the database and generate a new table that consists of the userId, movieId, user's rating, and client's rating.
 We then add a column where we calculate the absolute difference between the users' ratings and the client's ratings of the respective movie. Next, we are interested which user is the most similar in terms of ratings to the client. We group by the userId and create a column to check the MAE (mean absolute error) and the count of movies. Here we filter all the results where the MAE is 0 and the count is 1. Why? They are biased towards 1 movie rating that is the same. We calculate the rating difference with the formula (we use the power of 2 to give more bias towards a higher count of rated movies):
 
-<img src="https://render.githubusercontent.com/render/math?math=\frac{\sum\:MAE} {(\sum\:rated\:movies) ^ 2}">
+<img src="https://render.githubusercontent.com/render/math?math=\frac{MAE} {(\sum\:rated\:movies) ^ 2}">
 
 
 By sorting the table according to the specified formula, we can find the most similar user to the client. Then we sort the rated movies of the most similar user according to his/her preference and save the top 50 rated movies with a rating above and including 4. If there aren't enough movies, we retrieve more movies in the same way from the 2nd most similar user and so on. We check that we don't accidentally include any rated movies from the client. 
