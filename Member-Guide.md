@@ -19,7 +19,7 @@ You can also rate actors.
 
 ![](https://i.ibb.co/BBgXyHG/member-rate-actors.png)
 
-After you have rated movies and/or actors, you will receive personalized recommendations on the recommendations page. The training is started every 24 hours. For illustration purposes, the training can be started by pressing on the link "For demonstration purposes, you can click here..."
+After you have rated movies and/or actors, you will receive personalized recommendations on the recommendations page. The training is started every 24 hours. For illustration purposes, the training can be started by pressing on the link "For demonstration purposes, you can click here...". The process of training takes approximately 15 minutes on an AMD Ryzen™ 9 4900HS.
 
 ![](https://i.ibb.co/BL1fWNv/memberrec.png)
 
