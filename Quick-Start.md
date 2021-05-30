@@ -16,5 +16,5 @@ Start the whole project in a few simple steps.
 * The first startup takes a while, since the databases have to be initialized with a lot of data
 * After a while, you can visit [http://localhost](http://localhost) to access the webapp
 
-## Remarks to performance
+## Remarks to Performance of Training
 When the system starts the training process (every 15min or upon request), the performance of docker might drop drastically for a while. This is due to the fact that we have to train the recommender system on a CPU, which is not at all optimized for such tasks. We have to train on a CPU in order to make it work on every system, since training on the GPU needs GPU specific libraries. Under real conditions, we would obviously train the system on a GPU, where it would be a matter of 1-2 minutes to train the whole system.
