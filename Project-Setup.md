@@ -1,4 +1,4 @@
-In this section, we list the tools we used to collaborate and work together
+In this section, we list the tools we used to collaborate and work together.
 
 ## Github Kanban Board
 To manage the project, we made use of the Github Kanban Board. It can be found [here](https://github.com/yrutis/movie-recommender-system/projects/1)
