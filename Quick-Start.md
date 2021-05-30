@@ -11,7 +11,7 @@ Start the whole project in a few simple steps.
 * You can also change the watch-provider locale. This variable determines from which country the watch-providers should be displayed (e.g. Movie Available for streaming on Netflix in Switzerland). There are two occurrences of `tmdb.watch-provider-locale: "CH"`.
 
 ## 3. Setup and Start Docker
-* Create the docker network using `docker network create mrs'
+* Create the docker network using `docker network create mrs`
 * Start the project using `docker-compose up -d`. 
 * The first startup takes a while, since the databases have to be initialized with a lot of data
 * After a while, you can visit [http://localhost](http://localhost) to access the webapp
