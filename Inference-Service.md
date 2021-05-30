@@ -1,14 +1,67 @@
 inference-service implementation details
 
+# Inference-Service, Flask Microservice [![Build Status](https://travis-ci.com/yrutis/movie-recommender-system.svg?branch=main)](https://travis-ci.com/yrutis/movie-recommender-system) [![Quality Gate Status](https://sonaruzh.dev.eng.c-alm.ch/api/project_badges/measure?project=mrs-inference-service&metric=alert_status)](https://sonaruzh.dev.eng.c-alm.ch/dashboard?id=mrs-inference-service)
 
-## Endpoints
+The purpose of the inference-service microservice is to ...
 
-### Get Movies
-Returns a list of movies
+## Run the microservice
+In order to run the inference-service, the postgres database has to be running first! 
+### Docker-Compose
+The easiest way to run the inference-service is using the `docker-compose.yml` file provided in the project root.
+### Using an IDE
+The project can also be run using any IDE and their integrated tools start a flask server.
+### Start manually
+First, navigate to the inference-service folder. Then, create a new virtual environment using `python3.9 -m venv env`. After, install all dependencies using `pip install -r requirements.txt`. Finally start the server using `python manage.py run -h 0.0.0.0`.
 
+## Endpoint
+
+### Get Recommendations
+Returns a list of actors
 |||
 | ------------- | ------------- |
-| URL | http://server:port/api/movies/{amount}/{popularity} |
-| METHOD | GET |
-| PATH VARIABLES | amount = the number of movies to be returned, popularity = the popularity of the movies to be returned |
-| RESPONSE | list of movies |
+| URL | http://server:port/recommendations |
+| METHOD | POST |
+| CONTENT-TYPE| application/json |
+| REQUEST BODY | a list of rated movies
+| RESPONSE | list of recommended movies |
+
+<details>
+<summary>Example Request/Response</summary>
+<b>Request</b>
+<p>
+
+```
+POST http://localhost:6000/recommendations
+```
+
+</p>
+<b>Request Body</b>
+<p>
+
+```json
+[
+                {"movieId": 1, "my_rating": 2},
+                {"movieId": 2, "my_rating": 2},
+                {"movieId": 3, "my_rating": 2},
+                {"movieId": 4, "my_rating": 2},
+                {"movieId": 5, "my_rating": 2},
+                {"movieId": 6, "my_rating": 2},
+                {"movieId": 7, "my_rating": 2},
+                {"movieId": 8, "my_rating": 2},
+                {"movieId": 9, "my_rating": 2},
+                {"movieId": 10, "my_rating": 2},
+                {"movieId": 11, "my_rating": 2},
+                {"movieId": 12, "my_rating": 2},
+]
+```
+
+</p>
+<b>Response</b>
+<p>
+
+```json
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]
+```
+
+</p>
+</details>  
