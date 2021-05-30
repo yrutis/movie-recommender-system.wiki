@@ -7,7 +7,8 @@ In this section, we will cover the collaborative filtering (CF) algorithm that i
 ![collaborative_filtering_embedding](https://i.ibb.co/4SVkdV0/collaborative-filtering-embedding.png)
 
 Model prediction of rating (3.25 in yellow cell) = Dot product of the 2 green vectors (embedding vectors)+ 0.14 (Movie bias) + 0.87 (User bias). Now, these embedding matrices can be learned and this is basically what the learner does by adjusting the values in the embedding matrics using gradient descent. We train the CF algorithm for 5 epochs using the 1cycle policy recommended by fastAI. This takes approximately 15 minutes on an AMD Ryzen™ 9 4900HS. 
-The explanation is adapted from [here](https://towardsdatascience.com/collaborative-filtering-and-embeddings-part-1-63b00b9739ce)
+
+The explanation is adapted from [here](https://towardsdatascience.com/collaborative-filtering-and-embeddings-part-1-63b00b9739ce).
 
 ## Run the microservice
 In order to run the training-service, the postgres database has to be running first! 
