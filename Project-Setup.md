@@ -21,5 +21,9 @@ To continuously test and build our project, we used TravisCI because it can be i
 
 ![TravisCI](https://i.ibb.co/H4Jkxwb/travisci.png)
 
+## Code Quality
+In order to ensure the quality of our code, we used SonarQube.
+[https://sonaruzh.dev.eng.c-alm.ch/projects](https://sonaruzh.dev.eng.c-alm.ch/projects) 
+
 ## Whatsapp Group
 We used a Whatsapp group to discuss the workload and distribute the jobs.
