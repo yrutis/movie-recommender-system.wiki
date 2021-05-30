@@ -463,7 +463,7 @@ GET http://localhost:8080/api/recommendations/lastTrained
 </details>  
 
 ### Train
-Start the training. This endpoint is scheduled to run every 15 minutes, but also can be started manually. . Basic Authentication Required.
+Start the training. This endpoint is scheduled to run every day at 2 AM but can also be started manually. Basic Authentication Required.
 |||
 | ------------- | ------------- |
 | URL | http://server:port/api/recommendations/train |
