@@ -18,5 +18,5 @@ Finally, you retrieve your recommendations.
 
 You can filter the recommended movies by genre, release, language, and much more.
 
-![Free recommendations4]*https://i.ibb.co/bdMt8ws/memberfilters.png)
+![Free recommendations4](https://i.ibb.co/bdMt8ws/memberfilters.png)
 
