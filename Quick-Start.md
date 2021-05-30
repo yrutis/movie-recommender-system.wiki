@@ -13,7 +13,7 @@ Start the whole project in a few simple steps.
 ## 3. Setup and Start Docker
 * Create the docker network using `docker network create mrs`
 * Start the project using `docker-compose up -d`. 
-* The first startup takes a while, since the databases have to be initialized with a lot of data
+* The first startup takes a while, since the databases have to be initialized with a lot of data. The python micro-services might restart until they are able to initialize themselves with the data they need.
 * After a while, you can visit [http://localhost](http://localhost) to access the webapp
 
 ## Remarks to Performance of Training
