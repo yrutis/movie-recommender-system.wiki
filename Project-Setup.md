@@ -13,6 +13,9 @@ Sometimes it was not clear where the code belongs (e.g. tests). Then we created 
 ## Pull Requests
 Regularly, We merged the branches into the development branch (e.g. after a feature has been completed). 
 
+## Docker and Docker-compose
+We used docker to run and test our code. To start the complete project or several microservices, just run `docker-compose -d (optional microservice names)`.
+
 ## Continuous Integration
 To continuously test and build our project, we used TravisCI because it can be integrated nicely into the Github project. The image below shows TravisCI during a build.
 
