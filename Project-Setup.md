@@ -4,14 +4,14 @@ In this section, we list the tools we used to collaborate and work together.
 To manage the project, we made use of the Github Kanban Board. It can be found [here](https://github.com/yrutis/movie-recommender-system/projects/1)
 
 ## Branching Model
-We used the gitflow branching model. Shown in the image below. 
+We used the Gitflow branching model, shown in the image below. 
 
 ![Giflow Model](https://i.ibb.co/s28rqwK/4-2-1-1-gitflow.png)
 
 Sometimes it was not clear where the code belongs (e.g. tests). Then we created a branch without the prefix "hotfix" or "feature".
 
 ## Pull Requests
-Regularly, We merged the branches into the development branch (e.g. after a feature has been completed). 
+Regularly, we merged the branches into the development branch (e.g. after a feature has been completed). 
 
 ## Docker and Docker-compose
 We used docker to run and test our code. To start the complete project or several microservices, just run `docker-compose -d (optional microservice names)`.
