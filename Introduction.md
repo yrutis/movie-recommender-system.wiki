@@ -4,7 +4,7 @@ For our project, we implemented a recommender system for movies with a free and 
 
 In the free version, the user can get movie recommendations within seconds. The user rates randomly shown movies and actors. Based on the ratings the algorithm will show the user new movie recommendations. Additionally, the user can now further filter these results by genre and rating. More about our custom algorithm for the free users can be found in the "Inference Service" section.
 
-In the membership version, the user first registers and logs in. Then, similarly to the free version, the user selects movies and actors. The users' preferences are stored in the database and he/she then waits for 24h and will get recommendations based on movies liked by similar users (collaborative filtering). Furthermore, the user can extend his/her preferences by rating more movies. Since more preferences about the user are known, the algorithm will make better predictions. More on collaborative filtering can be found in the "Training Service" Section.
+In the membership version, the user first registers and logs in. Then, similarly to the free version, the user selects movies and actors. The users' preferences are stored in the database and he/she then waits for 24h and will get recommendations based on movies liked by similar users (collaborative filtering). Furthermore, the user can extend his/her preferences by rating more movies. Since more preferences about the user are known, the algorithm will make better predictions. More on collaborative filtering can be found in the "Training Service" section.
 
 ## Advantages
 
