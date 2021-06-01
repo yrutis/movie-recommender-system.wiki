@@ -13,7 +13,7 @@ Compared to other recommender systems, the advantage is the fact that you can ge
 * Get recommendations also based on actors, not only movies
 * Since the free version does not know you in advance, you can get recommendations from other genres you would not get if an algorithm tracks your previously watched films. (e.g. Someone who never watches fantasy movies →  Netflix would not recommend a fantasy movie. The free version of our tool still would recommend one and allow us to broaden the horizon of the user.)
 * You can adjust the popularity score of the movies/actors shown to you
-* You can filter the recommended movies by genre and language, genre, provider, and more
+* You can filter the recommended movies by genre and language, provider, and more
 
 In addition to the free version, the membership version covers the following use cases:
 * Refine your recommendations over time
